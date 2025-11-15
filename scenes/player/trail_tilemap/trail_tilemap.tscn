@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://dmu3gx5ef01rj"]
+
+[ext_resource type="Texture2D" uid="uid://bcq76x7h7cnrg" path="res://assets/walls.png" id="1_udb1t"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2tsx0"]
+texture = ExtResource("1_udb1t")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.13675, -2.69788, 4.13675, -2.69788, 5.2159, 3.95689, -3.41732, 4.67633)
+
+[sub_resource type="TileSet" id="TileSet_gqscp"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_2tsx0")
+
+[node name="TrailTileMap" type="TileMapLayer"]
+tile_set = SubResource("TileSet_gqscp")

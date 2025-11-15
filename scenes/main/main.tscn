@@ -1,0 +1,18 @@
+[gd_scene load_steps=6 format=3 uid="uid://db0bbt8p47t0p"]
+
+[ext_resource type="Script" uid="uid://2y2k3601qkvg" path="res://scenes/main/main.gd" id="1_l3cfh"]
+[ext_resource type="PackedScene" uid="uid://bpe4ot1me60b6" path="res://scenes/player/player.tscn" id="2_6q06x"]
+[ext_resource type="PackedScene" uid="uid://b615hl3b4lw5y" path="res://scenes/walls/walls.tscn" id="3_ow5a4"]
+[ext_resource type="PackedScene" uid="uid://c3vwa7wplm48r" path="res://scenes/goal/goal.tscn" id="4_hujxm"]
+[ext_resource type="PackedScene" uid="uid://dmu3gx5ef01rj" path="res://scenes/player/trail_tilemap/trail_tilemap.tscn" id="5_6q06x"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_l3cfh")
+
+[node name="Walls" parent="." instance=ExtResource("3_ow5a4")]
+
+[node name="Goal" parent="." instance=ExtResource("4_hujxm")]
+
+[node name="Player" parent="." instance=ExtResource("2_6q06x")]
+
+[node name="TrailTileMap" parent="." instance=ExtResource("5_6q06x")]
